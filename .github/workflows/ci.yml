@@ -34,7 +34,7 @@ jobs:
       - name: Verify PHP version
         run: |
           php -v
-          php -r 'exit(version_compare(PHP_VERSION, "8.5.12", ">=") ? 0 : 1);'
+          php -r 'exit(version_compare(PHP_VERSION, "8.5.13", ">=") ? 0 : 1);'
 
       - name: Install Couchbase PHP extension
         run: |
