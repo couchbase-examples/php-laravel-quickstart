@@ -1,5 +1,5 @@
-# Use the PHP 8.5.12 base image (Debian trixie)
-FROM php:8.5.12
+# Use the PHP 8.5.13 base image (Debian trixie)
+FROM php:8.5.13
 
 # Update package lists and install required dependencies
 RUN apt-get update -y \
